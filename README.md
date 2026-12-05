@@ -5,6 +5,8 @@ for the individual assignment on Quarto reproducible reports
 in DSCI 522 (Data Science Workflows).
 The instructions are on the DSCI 522 course website.
 
+Report: https://muhighmin.github.io/DSCI_522_dsci-individual-assignment-quarto-r-P/
+
 ### Dependencies
 
 - [Docker](https://www.docker.com/)
